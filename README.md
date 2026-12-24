@@ -2,7 +2,11 @@
 
 **D-Cursor-GreenCrystal** · 桌面造物所 / DESKTOP LAB · Windows
 
-> **V1.0 正式版尚未开放下载。** 本仓库提供产品说明。GitHub 的「Code → Download ZIP」仅包含文档，无法安装程序。
+[![下载 Windows 便携版 ZIP](https://img.shields.io/badge/Windows-%E4%B8%8B%E8%BD%BD_V1.0_ZIP-196447?style=for-the-badge)](https://github.com/lihaoranleonlee-arch/D-Cursor-GreenCrystal/releases/download/v1.0.0/D-Cursor-GreenCrystal-Windows-v1.0.0.zip)
+
+**[下载 V1.0 正式版 · Windows ZIP](https://github.com/lihaoranleonlee-arch/D-Cursor-GreenCrystal/releases/download/v1.0.0/D-Cursor-GreenCrystal-Windows-v1.0.0.zip)** · [版本说明与 SHA256 校验文件](https://github.com/lihaoranleonlee-arch/D-Cursor-GreenCrystal/releases/tag/v1.0.0)
+
+完整解压后双击 D-Cursor.exe。GitHub 的「Code → Download ZIP」仅包含文档。
 
 一片带有银白叶脉的绿水晶花烛叶，随鼠标移动轻轻弯曲。叶尖始终指向点击位置，叶片在停下时自然回弹。链接、文本选择和等待等操作有各自的植物形态。
 
@@ -15,7 +19,7 @@
 
 如果指针异常，先尝试 **Ctrl + Alt + F9** 紧急解绑。若快捷键无效，请重新打开程序，选择「解绑并恢复」。程序停止替换后，可按 Win + R 输入 `main.cpl`，在「指针」页重新应用原方案。
 
-程序依赖 .NET Framework 4.8。具体支持的 Windows 版本以正式发布说明为准。若 Windows 提示风险，请保留安全防护并核对文件来源。[反馈问题](https://github.com/lihaoranleonlee-arch/D-Cursor-GreenCrystal/issues)时请勿附带私人文件或个人信息。
+程序依赖 .NET Framework 4.8。已在 Windows 10 专业版 22H2 上验证启动、应用和解绑恢复。程序未签名。若 Windows 提示风险，请保留安全防护并核对文件来源。[反馈问题](https://github.com/lihaoranleonlee-arch/D-Cursor-GreenCrystal/issues)时请勿附带私人文件或个人信息。
 
 ---
 
@@ -23,7 +27,7 @@
 
 **D-Cursor-GreenCrystal** is a pixel-art cursor for Windows inspired by *Anthurium crystallinum*. The leaf bends as you move and settles as you stop. Its tip stays on the click target.
 
-**V1.0 is not yet available for download.** This repository contains documentation only. GitHub’s automatic source archives do not include the app.
+**[Download V1.0 for Windows (ZIP)](https://github.com/lihaoranleonlee-arch/D-Cursor-GreenCrystal/releases/download/v1.0.0/D-Cursor-GreenCrystal-Windows-v1.0.0.zip)** · [Release notes and checksum](https://github.com/lihaoranleonlee-arch/D-Cursor-GreenCrystal/releases/tag/v1.0.0). This portable application is unsigned. GitHub’s automatic source archives do not include the app.
 
 Extract the portable package before launching `D-Cursor.exe`. Preview the motion and size before applying. Double-click the tray leaf to reopen settings. Startup and automatic application are separate options. Some apps draw their own cursors.
 
